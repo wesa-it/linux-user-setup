@@ -878,14 +878,15 @@ ln -s ~/.config/heroic/tools/proton/Proton-GE-latest/ ~/.local/share/Steam/compa
 | Zettlr                          | `zettlr`                          | Official Repo |
 
 **Remote Desktop**
-| Purpose                 | Package                   | Source        |
-| :---------------------- | :------------------------ | :------------ |
-| Remmina                 | `remmina`                 | Official Repo |
-| FreeRDP                 | `freerdp`                 | Official Repo |
-| RDesktop                | `rdesktop`                | Official Repo |
-| Remmina Plugin RDesktop | `remmina-plugin-rdesktop` | AUR           |
-| Parsec                  | `parsec-bin`              | AUR           |
-| RustDesk                | `rustdesk-bin`            | AUR           |
+| Purpose                    | Package                   | Source        |
+| :------------------------- | :------------------------ | :------------ |
+| Remmina                    | `remmina`                 | Official Repo |
+| FreeRDP                    | `freerdp`                 | Official Repo |
+| RDesktop                   | `rdesktop`                | Official Repo |
+| Remmina Plugin RDesktop    | `remmina-plugin-rdesktop` | AUR           |
+| Parsec                     | `parsec-bin`              | AUR           |
+| RustDesk                   | `rustdesk-bin`            | AUR           |
+| chiaki-ng (PS Remote Play) | `chiaki-ng`               | AUR           |
 
 **Chat software**
 | Purpose           | Package                  | Source        |
