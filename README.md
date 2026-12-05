@@ -368,6 +368,27 @@ This is needed because Arch does not enable Bluetooth by default.
 sudo systemctl enable bluetooth --now
 ```
 ***
+
+## Tethering over USB
+
+This text is from the _Arch Wiki_ and can be found [here](https://wiki.archlinux.org/title/IPhone_tethering).
+
+Tethering natively over USB is the optimal choice as it provides a more stable connection and uses less batteries than Bluetooth or Wi-Fi.
+
+To tether your iPhone over USB, you will need to install [libimobiledevice](https://archlinux.org/packages/?name=libimobiledevice)
+and [usbmuxd](https://archlinux.org/packages/?name=usbmuxd). The *usbmuxd* package depends on *libimobiledevice*, which is responsible
+for performing the low-level connection to iOS devices. The *usbmuxd* package also includes an udev rule that automatically starts and
+stops the daemon whenever a device is connected or disconnected. See [iOS](https://wiki.archlinux.org/title/iOS) for more details.
+
+Connect the iOS device and verify that `usbmuxd.service` is automatically started.
+
+Next enable *Personal Hotspot* on your iPhone and plug it into your computer.
+At this point you will have a new Ethernet device available and should be able to use
+any [network manager](https://wiki.archlinux.org/title/Network_manager) to connect to
+the internet through the new iPhone Ethernet device, just like you would any other Ethernet connection.
+
+***
+
 ## 🎥🔴 OBS Studio
 
 Install from _Official Repositories_ and from the **AUR** (via `paru`):  
