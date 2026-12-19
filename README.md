@@ -877,19 +877,20 @@ ln -s ~/.config/heroic/tools/proton/Proton-GE-latest/ ~/.local/share/Steam/compa
 ## 🧰 Apps
 
 **System & Utils**  
-| Purpose           | Package       | Source        |
-| :---------------- | :------------ | :------------ |
-| Partition Manager | `gparted`     | Official Repo |
-| Fastfetch         | `fastfetch`   | Official Repo |
-| Tree              | `tree`        | Official Repo |
-| Htop              | `htop`        | Official Repo |
-| Speedtest         | `speedtest++` | AUR           |
-| FFMPEG            | `ffmpeg`      | Official Repo |
-| LACT              | `lact`        | AUR           |
-| Earlyoom          | `earlyoom`    | AUR           |
-| NCDU              | `ncdu`        | Official Repo |
-| YT-DLP            | `yt-dlp`      | Official Repo |
-| Paru              | `paru`        | Official Repo |
+| Purpose                | Package                     | Source        |
+| :--------------------- | :-------------------------- | :------------ |
+| Partition Manager      | `gparted`                   | Official Repo |
+| Fastfetch              | `fastfetch`                 | Official Repo |
+| Tree                   | `tree`                      | Official Repo |
+| Htop                   | `htop`                      | Official Repo |
+| Speedtest              | `speedtest++`               | AUR           |
+| FFMPEG                 | `ffmpeg`                    | Official Repo |
+| LACT                   | `lact`                      | AUR           |
+| Earlyoom               | `earlyoom`                  | AUR           |
+| NCDU                   | `ncdu`                      | Official Repo |
+| YT-DLP                 | `yt-dlp`                    | Official Repo |
+| Paru                   | `paru`                      | Official Repo |
+| Linux Wallpaper Engine | `linux-wallpaperengine-git` | AUR           |
 
 **Development**
 | Purpose                         | Package                           | Source        |
