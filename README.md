@@ -891,6 +891,7 @@ ln -s ~/.config/heroic/tools/proton/Proton-GE-latest/ ~/.local/share/Steam/compa
 | YT-DLP                 | `yt-dlp`                    | Official Repo |
 | Paru                   | `paru`                      | Official Repo |
 | Linux Wallpaper Engine | `linux-wallpaperengine-git` | AUR           |
+| LSFG-VK                | `lsfg-vk`                   | AUR           |
 
 **Development**
 | Purpose                         | Package                           | Source        |
