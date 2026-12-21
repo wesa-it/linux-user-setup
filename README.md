@@ -1,25 +1,24 @@
 # Arch or Arch (btw) based - Setup Notes
 Personal repository for customizing Arch or Arch based distros (e.g EndeavourOS).
 
-## sudo
+## `sudo`
 
-Since we need `sudo` that often, we're editing the configuration file to have passwordless access.  
+Enable passwordless `sudo` to avoid typing your password constantly.
 
-First switch to root.  
+1. Switch to `root`:
+   ```bash
+   su - # or sudo -s
+   ```
 
-```bash
-su root # or sudo -s
-```
+2. Add your user to the `wheel` group (used instead of `sudo` on e.g., EndeavourOS or CachyOS):
+   ```bash
+   usermod -aG wheel <your_username>
+   ```
 
-Then add your user to the wheel group (Normally it's the sudo group, but in EndeavourOS it's wheel).  
-```bash
-usermod -aG wheel <your_username>
-```
-
-Edit the `/etc/sudoers.d/10-installer` file to look like this (Added NOPASSWD: behind ALL at the end):  
-```bash
-%wheel ALL=(ALL:ALL) NOPASSWD:ALL
-```
+3. Edit `/etc/sudoers.d/10-installer` as root and append `NOPASSWD:ALL`:
+   ```sudoers
+   %wheel ALL=(ALL:ALL) NOPASSWD:ALL
+   ```
 
 ***
 
