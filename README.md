@@ -876,64 +876,58 @@ ln -s ~/.config/heroic/tools/proton/Proton-GE-latest/ ~/.local/share/Steam/compa
 
 ## 🧰 Apps
 
-**System & Utils**  
-| Purpose                | Package                     | Source        |
-| :--------------------- | :-------------------------- | :------------ |
-| Partition Manager      | `gparted`                   | Official Repo |
-| Fastfetch              | `fastfetch`                 | Official Repo |
-| Tree                   | `tree`                      | Official Repo |
-| Htop                   | `htop`                      | Official Repo |
-| Speedtest              | `speedtest++`               | AUR           |
-| FFMPEG                 | `ffmpeg`                    | Official Repo |
-| LACT                   | `lact`                      | AUR           |
-| Earlyoom               | `earlyoom`                  | AUR           |
-| NCDU                   | `ncdu`                      | Official Repo |
-| YT-DLP                 | `yt-dlp`                    | Official Repo |
-| Paru                   | `paru`                      | Official Repo |
-| Linux Wallpaper Engine | `linux-wallpaperengine-git` | AUR           |
-| LSFG-VK                | `lsfg-vk`                   | AUR           |
-| UMU Launcher           | `umu-launcher`              | Official Repo |
+<details>
+<summary>Click to expand and view all apps</summary>
 
-**Development**
-| Purpose                         | Package                           | Source        |
-| :------------------------------ | :-------------------------------- | :------------ |
-| Git                             | `git`                             | Official Repo |
-| IntelliJ IDEA Community Edition | `intellij-idea-community-edition` | Official Repo |
-| Zettlr                          | `zettlr`                          | Official Repo |
+| Category                  | App Name                    | Package                     | Source        |
+| :------------------------ | :-------------------------- | :-------------------------- | :------------ |
+| **System & Utils**        | Partition Manager           | `gparted`                   | Official Repo |
+| **System & Utils**        | Fastfetch                   | `fastfetch`                 | Official Repo |
+| **System & Utils**        | Tree                        | `tree`                      | Official Repo |
+| **System & Utils**        | Htop                        | `htop`                      | Official Repo |
+| **System & Utils**        | ST++ (Unofficial Ookla CLI) | `speedtest++`               | AUR           |
+| **System & Utils**        | Earlyoom                    | `earlyoom`                  | Official Repo |
+| **System & Utils**        | NCDU                        | `ncdu`                      | Official Repo |
+|                           |                             |                             |               |
+| **Desktop Customization** | Linux Wallpaper Engine      | `linux-wallpaperengine-git` | AUR           |
+|                           |                             |                             |               |
+| **AUR Helper**            | Paru                        | `paru`                      | Official Repo |
+|                           |                             |                             |               |
+| **GPU Stuff**             | LACT                        | `lact`                      | AUR           |
+|                           |                             |                             |               |
+| **Development**           | Git                         | `git`                       | Official Repo |
+| **Development**           | IntelliJ IDEA OSS           | `intellij-idea-oss`         | Official Repo |
+| **Development**           | Zettlr                      | `zettlr`                    | Official Repo |
+|                           |                             |                             |               |
+| **Remote Desktop**        | Remmina                     | `remmina`                   | Official Repo |
+| **Remote Desktop**        | FreeRDP                     | `freerdp`                   | Official Repo |
+| **Remote Desktop**        | RDesktop                    | `rdesktop`                  | Official Repo |
+| **Remote Desktop**        | Remmina Plugin RDesktop     | `remmina-plugin-rdesktop`   | AUR           |
+| **Remote Desktop**        | Parsec                      | `parsec-bin`                | AUR           |
+| **Remote Desktop**        | RustDesk                    | `rustdesk-bin`              | AUR           |
+| **Remote Desktop**        | chiaki-ng (PS Remote Play)  | `chiaki-ng`                 | AUR           |
+|                           |                             |                             |               |
+| **Recording & Download**  | Vice Clipper (Medal alt.)   | `vice-clipper`              | AUR           |
+| **Recording & Download**  | FFMPEG                      | `ffmpeg`                    | Official Repo |
+| **Recording & Download**  | YT-DLP                      | `yt-dlp`                    | Official Repo |
+|                           |                             |                             |               |
+| **Chat & Voice**          | Whatsie (Whatsapp)          | `whatsie`                   | AUR           |
+| **Chat & Voice**          | TeamSpeak6                  | `teamspeak`                 | AUR           |
+| **Chat & Voice**          | Materialgram                | `materialgram-bin`          | AUR           |
+| **Chat & Voice**          | Signal                      | `signal-desktop`            | Official Repo |
+| **Chat & Voice**          | Discord                     | `discord`                   | Official Repo |
+| **Chat & Voice**          | Vesktop                     | `vesktop-bin`               | AUR           |
+|                           |                             |                             |               |
+| **Games & Launchers**     | Modrinth Launcher           | `modrinth-app-bin`          | AUR           |
+| **Games & Launchers**     | Hytale Launcher             | `hytale-launcher-bin`       | AUR           |
+| **Games & Launchers**     | Eden Emu                    | `eden-bin`                  | AUR           |
+| **Games & Launchers**     | Faugus Launcher             | `faugus-launcher`           | AUR           |
+| **Games & Launchers**     | BeamMP Launcher             | `beammp-launcher-git`       | AUR           |
+| **Games & Launchers**     | LSFG-VK                     | `lsfg-vk`                   | AUR           |
+| **Games & Launchers**     | UMU Launcher                | `umu-launcher`              | Official Repo |
+|                           |                             |                             |               |
+| **Music**                 | Spotify                     | `spotify-launcher`          | Official Repo |
 
-**Remote Desktop**
-| Purpose                    | Package                   | Source        |
-| :------------------------- | :------------------------ | :------------ |
-| Remmina                    | `remmina`                 | Official Repo |
-| FreeRDP                    | `freerdp`                 | Official Repo |
-| RDesktop                   | `rdesktop`                | Official Repo |
-| Remmina Plugin RDesktop    | `remmina-plugin-rdesktop` | AUR           |
-| Parsec                     | `parsec-bin`              | AUR           |
-| RustDesk                   | `rustdesk-bin`            | AUR           |
-| chiaki-ng (PS Remote Play) | `chiaki-ng`               | AUR           |
+</details>
 
-**Chat software**
-| Purpose           | Package                  | Source        |
-| :---------------- | :----------------------- | :------------ |
-| Whatsie/Whatsapp  | `whatsie`                | AUR           |
-| TeamSpeak6        | `teamspeak`              | AUR           |
-| Materialgram      | `materialgram-bin`       | AUR           |
-| Signal            | `signal-desktop`         | Official Repo |
-| Discord           | `discord`                | Official Repo |
-| Vesktop           | `vesktop-bin`            | AUR           |
-
-**Games**
-| Purpose           | Package                  | Source        |
-| :---------------- | :----------------------- | :------------ |
-| Modrinth Launcher | `modrinth-app-bin`       | AUR           |
-| Hytale Launcher   | `hytale-launcher-bin`    | AUR           |
-| Eden Emu          | `eden-bin`               | AUR           |
-| Faugus Launcher   | `faugus-launcher`        | AUR           |
-| BeamMP Launcher   | `beammp-launcher-git`    | AUR           |
-
-**Music software**
-| Purpose           | Package                  | Source        |
-| :---------------- | :----------------------- | :------------ |
-| Spotify           | `spotify-launcher`       | Official Repo |
 ***
-
