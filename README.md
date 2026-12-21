@@ -892,6 +892,7 @@ ln -s ~/.config/heroic/tools/proton/Proton-GE-latest/ ~/.local/share/Steam/compa
 | Paru                   | `paru`                      | Official Repo |
 | Linux Wallpaper Engine | `linux-wallpaperengine-git` | AUR           |
 | LSFG-VK                | `lsfg-vk`                   | AUR           |
+| UMU Launcher           | `umu-launcher`              | Official Repo |
 
 **Development**
 | Purpose                         | Package                           | Source        |
