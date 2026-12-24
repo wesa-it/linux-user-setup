@@ -1,3 +1,12 @@
+> [!IMPORTANT]
+> **Contributors Welcome!**
+>
+> I want to make this repository look cleaner and more polished. Feel free to open a pull request!
+>
+> **My Ideas:**
+> - Separate files for better readability and navigation
+> - General cleanup and formatting improvements
+
 # Arch or Arch (btw) based - Setup Notes
 Personal repository for customizing Arch or Arch based distros (e.g EndeavourOS).
 
